@@ -1,0 +1,31 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WindowsWebServiceManager", "WindowsWebServiceManager.csproj", "{E5B1E1C8-7F4A-4B6A-9B0A-1C2F3D4E5F60}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WindowsWebServiceManager.Tests", "Tests\WindowsWebServiceManager.Tests.csproj", "{9C2E7B11-2F8D-4F2D-9D11-7A2B3C4D5E61}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WindowsWebServiceManager.TestTarget", "TestTarget\WindowsWebServiceManager.TestTarget.csproj", "{4D7C9A23-3E1B-4C3A-9C5E-8B6D5F7E1A62}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E5B1E1C8-7F4A-4B6A-9B0A-1C2F3D4E5F60}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E5B1E1C8-7F4A-4B6A-9B0A-1C2F3D4E5F60}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E5B1E1C8-7F4A-4B6A-9B0A-1C2F3D4E5F60}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E5B1E1C8-7F4A-4B6A-9B0A-1C2F3D4E5F60}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9C2E7B11-2F8D-4F2D-9D11-7A2B3C4D5E61}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9C2E7B11-2F8D-4F2D-9D11-7A2B3C4D5E61}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9C2E7B11-2F8D-4F2D-9D11-7A2B3C4D5E61}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9C2E7B11-2F8D-4F2D-9D11-7A2B3C4D5E61}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4D7C9A23-3E1B-4C3A-9C5E-8B6D5F7E1A62}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4D7C9A23-3E1B-4C3A-9C5E-8B6D5F7E1A62}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4D7C9A23-3E1B-4C3A-9C5E-8B6D5F7E1A62}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4D7C9A23-3E1B-4C3A-9C5E-8B6D5F7E1A62}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
